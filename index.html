@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Форма — учебный лендинг дизайн-студии. Айдентика, сайты и графика.">
+  <title>Форма — дизайн-студия</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- 1. Шапка. На маленьком экране навигацию заменяет кнопка меню. -->
+  <header class="header" id="top" data-js="menu">
+    <div class="container header-row">
+      <a class="logo" href="#top" aria-label="Форма — на главную">форма<sup>®</sup></a>
+      <div class="dropdown"><button class="button menu-button" type="button" aria-controls="navigation" aria-expanded="false">Меню</button>
+      <nav class="navigation" id="navigation" aria-label="Основная навигация">
+        <a href="#projects">Работы</a>
+        <a href="#services">Услуги</a>
+        <a href="#process">Процесс</a>
+        <a href="#faq">FAQ</a>
+      <a href="#contact">Контакты</a></nav></div>
+      <button class="button header-contact" data-request>Обсудить проект</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Главный экран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Независимая дизайн-студия</p>
+          <h1 id="hero-title">Идеям нужна<br>форма.</h1>
+          <p class="hero-description">Превращаем смысл в визуальный язык.<br>Создаём айдентику, сайты и графику,<br>которые хочется рассматривать.</p>
+          <a class="button button-accent" href="#projects">Смотреть работы</a>
+          <p class="hero-note">От первой мысли до готового дизайна</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-caption"><span>Ф / 01</span><span>СМЫСЛ → ФОРМА</span></div>
+          <img src="images/hero-shapes.svg" width="272" height="272" alt="">
+          <p>Простые формы. Сильные идеи.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Работы. В ПР №4 фильтры будут скрывать лишние карточки. -->
+    <section class="section projects" id="projects" data-js="tabs" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">01 / Избранное</p>
+          <h2 id="projects-title">Работы, которые<br>говорят за нас</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Фильтры работ">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter-button" type="button" data-filter="identity" aria-pressed="false">Айдентика</button>
+          <button class="filter-button" type="button" data-filter="posters" aria-pressed="false">Постеры</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-category="identity">
+            <div class="project-cover cover-point">
+              <p class="cover-title">ТОЧКА</p>
+              <img src="images/point-shapes.svg" width="168" height="94" alt="">
+              <p class="cover-caption">КОФЕ • ЛЮДИ • МЕСТО</p>
+            </div>
+            <h3>Точка</h3>
+            <p class="project-description">Айдентика / городская кофейня</p>
+          </article>
+          <article class="project-card" data-category="posters">
+            <div class="project-cover cover-rhythm">
+              <p class="cover-title">РИТМ</p>
+              <img src="images/rhythm-shapes.svg" width="170" height="94" alt="">
+              <p class="cover-caption">ФЕСТИВАЛЬ НОВОГО ЗВУКА</p>
+            </div>
+            <h3>Ритм</h3>
+            <p class="project-description">Постеры / музыкальный фестиваль</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Услуги. Все карточки используют один CSS-класс. -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">02 / Что мы делаем</p>
+          <h2 id="services-title">От знака до сайта</h2>
+        </div>
+        <div class="slider" role="group" aria-label="Услуги">
+          <button class="arrow" aria-label="Предыдущая услуга">←</button>
+          <div class="slides" aria-live="polite">
+          <article class="service-card">
+            <p class="eyebrow">01 / Айдентика</p>
+            <h3>Бренд с характером</h3>
+            <p>Логотип, палитра и графика. Собираем узнаваемый образ бренда.</p>
+          </article>
+          <article class="service-card">
+            <p class="eyebrow">02 / Веб-дизайн</p>
+            <h3>Сайт со смыслом</h3>
+            <p>Лендинги и небольшие сайты. Продумываем путь от первого экрана до действия.</p>
+          </article>
+          <article class="service-card">
+            <p class="eyebrow">03 / Графика</p>
+            <h3>Идея на носителях</h3>
+            <p>Постеры, упаковка и соцсети. Помогаем дизайну жить за пределами экрана.</p>
+          </article>
+        </div>
+          <button class="arrow" aria-label="Следующая услуга">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Этапы работы -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">03 / Процесс</p>
+          <h2 id="process-title">Понятно на каждом<br>этапе</h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <p class="step-number">01</p>
+            <h3>Знакомимся</h3>
+            <p>Погружаемся в задачу. Обсуждаем аудиторию, цели и ограничения.</p>
+          </li>
+          <li class="step">
+            <p class="step-number">02</p>
+            <h3>Находим идею</h3>
+            <p>Исследуем контекст и предлагаем визуальное направление.</p>
+          </li>
+          <li class="step">
+            <p class="step-number">03</p>
+            <h3>Собираем дизайн</h3>
+            <p>Развиваем выбранную концепцию и проверяем её на носителях.</p>
+          </li>
+          <li class="step">
+            <p class="step-number">04</p>
+            <h3>Передаём результат</h3>
+            <p>Готовим исходники и рекомендации для дальнейшей работы.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. FAQ. Первый ответ открыт, остальные имеют атрибут hidden. -->
+    <section class="section" id="faq" data-js="accordion" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">04 / Вопросы</p>
+          <h2 id="faq-title">До того, как начнём</h2>
+        </div>
+        <div class="accordion">
+          <article class="accordion-item is-open">
+            <h3><button class="accordion-button" type="button" id="question-1" aria-expanded="true" aria-controls="answer-1">С чего начинается работа?<span class="chevron" aria-hidden="true"></span></button></h3>
+            <p class="accordion-answer" id="answer-1" aria-labelledby="question-1">С короткого знакомства: обсудим задачу, аудиторию и сроки. Затем подготовим предложение с этапами и составом работ.</p>
+          </article>
+          <article class="accordion-item">
+            <h3><button class="accordion-button" type="button" id="question-2" aria-expanded="false" aria-controls="answer-2">Сколько времени занимает проект?<span class="chevron" aria-hidden="true"></span></button></h3>
+            <p class="accordion-answer" id="answer-2" aria-labelledby="question-2" hidden>Небольшой лендинг — от двух недель, айдентика — от трёх. Точные сроки определяем после обсуждения задачи.</p>
+          </article>
+          <article class="accordion-item">
+            <h3><button class="accordion-button" type="button" id="question-3" aria-expanded="false" aria-controls="answer-3">Что я получу в конце?<span class="chevron" aria-hidden="true"></span></button></h3>
+            <p class="accordion-answer" id="answer-3" aria-labelledby="question-3" hidden>Исходные файлы, материалы для печати или разработки и понятную инструкцию по использованию дизайна.</p>
+          </article>
+          <article class="accordion-item">
+            <h3><button class="accordion-button" type="button" id="question-4" aria-expanded="false" aria-controls="answer-4">Можно заказать только один этап?<span class="chevron" aria-hidden="true"></span></button></h3>
+            <p class="accordion-answer" id="answer-4" aria-labelledby="question-4" hidden>Да. Можем разработать только логотип, серию постеров или макет лендинга под вашу задачу.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Контакты. Адрес демонстрационный: это учебный проект. -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="eyebrow">Есть задача?</p>
+        <h2 id="contact-title">Давайте придадим<br>ей форму.</h2>
+        <p>Расскажите об идее в заявке.<br>Мы поможем найти точку старта.</p>
+        <button class="button" data-request>Оставить заявку</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Подвал. Диагностика JavaScript нужна по заданию ПР №3. -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-row">
+        <a class="logo" href="#top">форма<sup>®</sup></a>
+        <p>Дизайн начинается с разговора.</p>
+        <div class="social-links" aria-label="Социальные площадки">
+          <a href="https://t.me/">Telegram</a>
+          <a href="https://www.behance.net/">Behance</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Форма · Учебный концепт</p>
+        <p data-js-status>Проверяем подключение JavaScript...</p>
+      </div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="request-title">
+    <form novalidate>
+      <button type="button" class="close" aria-label="Закрыть форму">×</button>
+      <h2 id="request-title">Обсудить проект</h2>
+      <p>Заполните все поля. Отправку нужно подтвердить в почтовом приложении.</p>
+      <label>Имя
+        <input name="client" autocomplete="name" required maxlength="60" placeholder="Анна Петрова" autofocus>
+      </label>
+      <label>Телефон
+        <input name="phone" type="tel" autocomplete="tel" required maxlength="25" placeholder="+7 (999) 123-45-67">
+      </label>
+      <label>Электронная почта
+        <input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="anna@example.com">
+      </label>
+      <label>О проекте
+        <textarea name="project" required maxlength="500" rows="3" placeholder="Что нужно сделать и в какие сроки?"></textarea>
+      </label>
+      <button class="button button-accent">Подготовить письмо</button>
+      <p role="status"></p>
+    </form>
+  </dialog>
+</body>
+</html>
