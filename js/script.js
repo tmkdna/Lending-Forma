@@ -173,3 +173,11 @@ form.onsubmit = (event) => {
   location.href = "mailto:" + recipient + "?subject=" +
     encodeURIComponent("Заявка на проект") + "&body=" + encodeURIComponent(body);
 };
+
+// Учебное окно появляется при каждой загрузке страницы.
+const cookieDialog = document.querySelector("#cookies");
+cookieDialog.showModal();
+
+cookieDialog.querySelectorAll("button").forEach(button => {
+  button.onclick = () => cookieDialog.close();
+});

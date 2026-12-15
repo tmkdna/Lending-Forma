@@ -572,3 +572,9 @@ input, textarea {
 }
 [aria-invalid="true"] { border-color: #b22608; }
 form small { display: block; color: #a62207; font-size: 13px; }
+
+/* Уведомление о cookie */
+#cookies h2 { font-size: 30px; }
+#cookies p { margin: 16px 0 24px; line-height: 1.5; }
+.cookie-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cookie-actions button { flex: 1 0 auto; padding: 14px 18px; }
